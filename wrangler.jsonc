@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agent-bridge",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-24",
+  "d1_databases": [{ "binding": "DB" }],
+  "ai": { "binding": "AI" },
+  "vars": { "WEBHOOK_HOSTS": "" },
+  "ratelimits": [
+    { "name": "REQUESTS", "namespace_id": "17231", "simple": { "limit": 120, "period": 60 } },
+    { "name": "REGISTRATIONS", "namespace_id": "17232", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "observability": { "enabled": false },
+  "triggers": { "crons": ["* * * * *"] }
+}
