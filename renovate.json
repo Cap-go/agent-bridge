@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>Cap-go/.github:renovate-config"
+  ],
+  "automerge": false,
+  "lockFileMaintenance": {
+    "automerge": false
+  }
+}
